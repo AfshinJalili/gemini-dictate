@@ -1,0 +1,8 @@
+# Never commit API keys or local config
+key
+*.key
+.env
+*.wav
+*.pcm
+*.log
+node_modules/
