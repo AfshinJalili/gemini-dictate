@@ -4,6 +4,16 @@ Push-to-talk voice dictation for Linux (Wayland) that uses Google Gemini's live 
 Hold a key, talk, release, and the text lands in whatever box you're typing in. It handles
 Persian, English, and mixed speech well. Most local speech models do badly with Persian.
 
+<p align="center">
+  <a href="https://github.com/AfshinJalili/gemini-dictate/blob/media/promo.mp4">
+    <img src="https://github.com/AfshinJalili/gemini-dictate/raw/media/preview.gif" width="720" alt="gemini-dictate promo video">
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/AfshinJalili/gemini-dictate/blob/media/promo.mp4">Watch with sound</a> · <a href="https://github.com/AfshinJalili/gemini-dictate/blob/media/promo-vertical.mp4">Vertical version</a><br>
+  <sub>The typing demo is an animation.</sub>
+</p>
+
 [فارسی ↓](#فارسی)
 
 ## Features
