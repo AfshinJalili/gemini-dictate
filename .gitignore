@@ -6,3 +6,5 @@ key
 *.pcm
 *.log
 node_modules/
+bench/audio/
+*.pkg.tar.*

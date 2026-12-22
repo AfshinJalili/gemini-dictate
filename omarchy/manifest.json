@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "afshinjalili.gemini-dictate",
+  "name": "Gemini Dictate",
+  "version": "0.2.0",
+  "author": "Afshin Jalili",
+  "description": "Shows what dictation is doing and opens its panel",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Dictation",
+    "description": "Dictation status; click for recent dictations, words and settings",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

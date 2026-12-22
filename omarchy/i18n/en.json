@@ -1,0 +1,7 @@
+{
+  "idle": "Dictation",
+  "recording": "Listening…",
+  "working": "Transcribing…",
+  "error": "A dictation failed. Click to retry it",
+  "off": "Dictation is off. Right-click to turn it on"
+}

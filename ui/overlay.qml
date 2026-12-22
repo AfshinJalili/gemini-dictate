@@ -40,7 +40,7 @@ ShellRoot {
     if (!clients.length) idle.restart()
   }
 
-  Timer { id: hideTimer; interval: root.state === "error" ? 2600 : 900; onTriggered: root.shown = false }
+  Timer { id: hideTimer; interval: root.state === "error" || (root.state === "done" && root.message) ? 2600 : 900; onTriggered: root.shown = false }
   Timer { id: idle; interval: 15 * 60 * 1000; running: true; onTriggered: if (!root.clients.length) Qt.quit() }
 
   SocketServer {

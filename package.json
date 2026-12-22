@@ -1,0 +1,11 @@
+{
+  "name": "gemini-dictate",
+  "version": "0.2.0",
+  "description": "Push-to-talk dictation for Wayland that handles mixed languages and technical terms",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "bin": { "gemini-dictate": "bin/gemini-dictate" },
+  "engines": { "node": ">=22.7" },
+  "scripts": { "test": "node --test" }
+}

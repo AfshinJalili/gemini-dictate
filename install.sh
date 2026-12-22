@@ -2,6 +2,7 @@
 # Installs gemini-dictate for the current user:
 #   - links bin/gemini-dictate into ~/.local/bin
 #   - creates ~/.config/gemini-dictate and (optionally) stores your Gemini API key there
+#   - on Omarchy, offers to add the microphone button to the bar
 # It does not touch your compositor config; see README.md for the key binding.
 set -euo pipefail
 
@@ -20,9 +21,8 @@ if ((${#missing[@]})); then
   exit 1
 fi
 
-node_major="$(node -p 'process.versions.node.split(".")[0]')"
-if ((node_major < 22)); then
-  echo "Node.js 22 or newer is required (found $(node --version)); it needs the built-in WebSocket."
+if ! node -e 'const [a, b] = process.versions.node.split(".").map(Number); process.exit(a > 22 || (a === 22 && b >= 7) ? 0 : 1)'; then
+  echo "Node.js 22.7 or newer is required (found $(node --version))."
   exit 1
 fi
 
@@ -47,6 +47,25 @@ case ":$PATH:" in
 *) echo "Note: $bin_dir is not on your PATH; add it so your key binding can find gemini-dictate." ;;
 esac
 
+if ! command -v qs >/dev/null 2>&1; then
+  echo "Note: without Quickshell (qs) there is no overlay and no panel. Dictation itself works."
+elif command -v omarchy >/dev/null 2>&1 && [[ -t 0 ]]; then
+  read -rp "Add the microphone button to the Omarchy bar? [Y/n] " answer
+  if [[ ! "$answer" =~ ^[Nn] ]]; then
+    plugin="$HOME/.config/omarchy/plugins/afshinjalili.gemini-dictate"
+    mkdir -p "$plugin"
+    cp -r "$repo/omarchy/." "$plugin/"
+    # The shell only knows a new plugin after a rescan, which takes a moment.
+    omarchy-shell shell rescanPlugins >/dev/null || true
+    for _ in {1..40}; do
+      omarchy plugin list --json 2>/dev/null | grep -q '"afshinjalili.gemini-dictate"' && break
+      sleep 0.05
+    done
+    omarchy bar put afshinjalili.gemini-dictate --section right ||
+      echo "Couldn't add it to the bar. Try: omarchy bar put afshinjalili.gemini-dictate --section right"
+  fi
+fi
+
 echo
 echo "Done. Next: bind a key to 'gemini-dictate start' (press) and 'gemini-dictate stop' (release)."
-echo "Examples are in $repo/examples/."
+echo "Examples are in $repo/examples/. Then check everything with: gemini-dictate doctor"
