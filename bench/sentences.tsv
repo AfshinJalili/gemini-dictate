@@ -1,0 +1,51 @@
+# id	category	what to say (empty: read the text as it is)	expected text; {terms} must come out exactly
+m01	mixed		یه {component} جدید برای {Login} بساز و از {TypeScript} استفاده کن.
+m02	mixed		این {useEffect} هر بار اجرا می‌شه، باید {dependency array} رو درست کنیم.
+m03	mixed		فکر کنم مشکل از {cache} باشه، یه بار {Redis} رو ریستارت کن.
+m04	mixed		{pull request} رو دیدم، فقط یه {comment} کوچیک گذاشتم.
+m05	mixed		می‌خوام {Docker} رو روی سرور نصب کنم ولی {permission} ندارم.
+m06	mixed		لطفاً {README} رو آپدیت کن و یه بخش {Troubleshooting} بهش اضافه کن.
+m07	mixed		جلسه‌ی {sprint planning} افتاد بعدازظهر، {deadline} هم فرداست.
+m08	mixed		این {API} خیلی کنده، بهتره {response} رو {cache} کنیم.
+m09	mixed		با {Claude Code} یه اسکریپت نوشتم که {log}ها رو خلاصه می‌کنه.
+m10	mixed		اگه {build} خراب شد، اول {environment variable}ها رو چک کن.
+m11	mixed		تست‌ها توی {CI} رد می‌شن ولی روی {localhost} مشکلی نیست.
+m12	mixed		می‌تونیم از {PostgreSQL} استفاده کنیم، ولی {SQLite} برای شروع کافیه.
+m13	mixed		I think we should {deploy} it tomorrow، چون امروز همه خسته‌ان.
+m14	mixed		{Hyprland} رو آپدیت کردم و همه‌ی {keybinding}ها خراب شد.
+p01	persian		سلام، من چند دقیقه دیگه می‌رسم، لطفاً شروع نکنین.
+p02	persian		به نظرم بهتره اول مشکل اصلی رو پیدا کنیم، بعد بریم سراغ راه‌حل.
+p03	persian		می‌شه لطفاً فردا صبح قبل از جلسه به من زنگ بزنی؟
+p04	persian		نمی‌دونم چرا، ولی از دیروز تا حالا اینترنت خیلی ضعیف شده.
+p05	persian		گزارش ماهانه باید تا پایان هفته برای مدیر ارسال شود.
+p06	persian		این کتاب رو خوندم و خیلی خوشم اومد، حتماً بهت پیشنهاد می‌کنم.
+p07	persian		اگر امکان دارد، زمان جلسه را به هفته‌ی آینده منتقل کنید.
+p08	persian		هوا خیلی سرد شده، یادت نره لباس گرم بپوشی.
+e01	english		Let's move the retry logic into its own module and add a test for the timeout.
+e02	english		The {API} returns an empty list when the user has no projects.
+e03	english		Can you check why the {WebSocket} closes after a while?
+e04	english		I'd rather keep this simple and avoid adding another dependency.
+e05	english		Rename the function to {getUserById} and update every caller.
+e06	english		Please review the migration before we run it in production.
+e07	english		The overlay works on {Sway}, but I haven't tested it on {KDE}.
+e08	english		We should log the error instead of silently ignoring it.
+c01	code	فایل سورس اسلش مین دات پای رو باز کن	فایل {src/main.py} رو باز کن.
+c02	code	گیت استتوس رو بزن بعد گیت پوش کن	{git status} رو بزن، بعد {git push} کن.
+c03	code	توی پکیج دات جیسون نسخه‌ی ری‌اکت رو عوض کن	توی {package.json} نسخه‌ی {React} رو عوض کن.
+c04	code	ان پی ام ران دو رو اجرا کن	{npm run dev} رو اجرا کن.
+c05	code	کلید رو بذار توی دات ای ان وی و کامیتش نکن	کلید رو بذار توی {.env} و {commit}ش نکن.
+c06	code	run git commit dash m and then the message	Run {git commit -m} and then the message.
+c07	code	open tilde slash dot config slash hypr	Open {~/.config/hypr}.
+c08	code	داکر کامپوز آپ دش دی رو بزن	{docker compose up -d} رو بزن.
+c09	code	add the dash dash verbose flag to the script	Add the {--verbose} flag to the script.
+c10	code	متغیر مکس آندرلاین ریترایز رو کمتر کن	متغیر {MAX_RETRIES} رو کمتر کن.
+c11	code	سودو پک‌من دش اس کوییک شل رو بزن	{sudo pacman -S quickshell} رو بزن.
+c12	code	the bug is in lib slash history dot m j s	The bug is in {lib/history.mjs}.
+s01	spoken	set the port to eight thousand, sorry, three thousand	Set the port to {3000}.
+s02	spoken	پورت رو بذار هشت هزار، ببخشید، سه هزار	پورت رو بذار {3000}.
+s03	spoken	um I think uh we should start with the tests	I think we should start with the tests.
+s04	spoken	اِ فکر کنم اوم باید از اول شروع کنیم	فکر کنم باید از اول شروع کنیم.
+s05	spoken	جلسه سه‌شنبه‌ست، نه یعنی چهارشنبه، بعدازظهر	جلسه چهارشنبه‌ست، بعدازظهر.
+s06	spoken	it's forty two, not twenty four	It's {42}, not {24}.
+s07	spoken	the version is three point five	The version is {3.5}.
+s08	spoken	با کلود اوپوس فایو پوینت فایو امتحانش کن	با {Claude Opus 5.5} امتحانش کن.
