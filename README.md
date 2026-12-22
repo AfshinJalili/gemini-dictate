@@ -7,6 +7,16 @@ set too.
 
 <img src="docs/panel.png" width="400" alt="The panel: recent dictations in Persian and English, with search, and a failed one that can be retried">
 
+<p align="center">
+  <a href="https://github.com/AfshinJalili/gemini-dictate/blob/media/promo.mp4">
+    <img src="https://github.com/AfshinJalili/gemini-dictate/raw/media/preview.gif" width="720" alt="gemini-dictate promo video">
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/AfshinJalili/gemini-dictate/blob/media/promo.mp4">Watch with sound</a> · <a href="https://github.com/AfshinJalili/gemini-dictate/blob/media/promo-vertical.mp4">Vertical version</a><br>
+  <sub>The typing demo is an animation.</sub>
+</p>
+
 [فارسی ↓](#فارسی)
 
 ## Features
