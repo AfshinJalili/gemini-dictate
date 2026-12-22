@@ -1,0 +1,33 @@
+# Maintainer: Afshin Jalili
+pkgname=gemini-dictate
+pkgver=0.2.0
+pkgrel=1
+pkgdesc="Push-to-talk dictation for Wayland that handles mixed languages and technical terms"
+arch=('any')
+url="https://github.com/AfshinJalili/gemini-dictate"
+license=('MIT')
+depends=('nodejs>=22.7' 'alsa-utils' 'wl-clipboard' 'wtype' 'libnotify')
+optdepends=('quickshell: on-screen overlay and panel'
+            'pipewire-audio: start and stop sounds')
+source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
+sha256sums=('SKIP') # filled in by updpkgsums once the release tag exists
+
+check() {
+  cd "$pkgname-$pkgver"
+  node --test
+}
+
+package() {
+  cd "$pkgname-$pkgver"
+  local lib="$pkgdir/usr/lib/$pkgname"
+  install -Dm755 bin/gemini-dictate "$lib/bin/gemini-dictate"
+  install -Dm644 package.json -t "$lib"
+  install -Dm644 lib/*.mjs -t "$lib/lib"
+  install -Dm644 ui/*.qml -t "$lib/ui"
+  install -d "$pkgdir/usr/bin"
+  ln -s "/usr/lib/$pkgname/bin/gemini-dictate" "$pkgdir/usr/bin/gemini-dictate"
+  install -Dm644 README.md examples/* -t "$pkgdir/usr/share/doc/$pkgname"
+  install -d "$pkgdir/usr/share/$pkgname"
+  cp -r omarchy "$pkgdir/usr/share/$pkgname/omarchy"
+  install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname"
+}
