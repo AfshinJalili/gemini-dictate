@@ -1,5 +1,13 @@
 # gemini-dictate
 
+> **DEPRECATED / ARCHIVED**
+>
+> This project has been retired and superseded by **[Harf (حرف)](https://github.com/AfshinJalili/harf)** — a faster, offline-first + Gemini dictation suite for **Linux desktop** and **Android mobile** with full Persian/English support, accurate on-device models, custom word lists, and history.
+>
+> This repository is kept as a read-only archive for historical reference. No further updates or fixes will be made here. Please migrate to **[github.com/AfshinJalili/harf](https://github.com/AfshinJalili/harf)**.
+
+---
+
 Dictation for people who mix languages and technical terms in one sentence. Hold a key, talk,
 release, and the text lands in whatever box you're typing in. It runs on Linux (Wayland) and uses
 Google Gemini's live transcription. It's tuned for Persian mixed with English; other languages can be
@@ -219,6 +227,12 @@ MIT
 ---
 
 ## فارسی
+
+> **منسوخ / آرشیوشده (DEPRECATED / ARCHIVED)**
+>
+> این پروژه بازنشسته شده و جای خود را به **[حرف (Harf)](https://github.com/AfshinJalili/harf)** داده است؛ نسخه‌ی جدید و کامل برای **دسکتاپ لینوکس** و **اپ موبایل اندروید** با پشتیبانی آفلاین (tinyasr) و آنلاین (Gemini)، دقت بسیار بالاتر در فارسی و انگلیسی، واژه‌نامه و تاریخچه.
+>
+> این مخزن صرفاً به‌عنوان آرشیو نگه داشته می‌شود. لطفاً به **[github.com/AfshinJalili/harf](https://github.com/AfshinJalili/harf)** مهاجرت کنید.
 
 دیکته‌ی صوتی «نگه دار، حرف بزن، ول کن» برای لینوکس (Wayland) با تبدیل گفتار به متنِ زنده‌ی
 Gemini. فارسی، انگلیسی و ترکیبشون رو خوب تشخیص می‌ده. بیشتر مدل‌های آفلاین توی فارسی ضعیفن.
